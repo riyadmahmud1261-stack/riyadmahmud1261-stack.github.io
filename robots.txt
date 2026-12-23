@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://riyadmahmud1261-stack.github.io/sitemap.xml
